@@ -1,11 +1,11 @@
-##### array_flatten_into_dot()
+##### array_flatten_into_dots()
 
-The `array_flatten_into_dot()` function flattens a multi-dimensional array into one single level with the keys compressed into dot notation to indicate each depth level.  If you want to prefix the keys, just pass in the prefix as the second argument.
+The `array_flatten_into_dots()` function flattens a multi-dimensional array into one single level with the keys compressed into dot notation to indicate each depth level.  If you want to prefix the keys, just pass in the prefix as the second argument.
 
 Syntax:
 
 ```
-array array_flatten_into_dot( 
+array array_flatten_into_dots( 
      array array $subjectArray, 
      [ string $keyPrefix ]
 );
