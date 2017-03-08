@@ -34,3 +34,6 @@ $user = array_add( $user, array( 'social', 'website' ), 'https://bobjones.com' )
    )
 */   
 ```
+
+***
+[&laquo; Back to Array API](https://github.com/WPFulcrum/Support/wiki/Array-API-Functionality)
