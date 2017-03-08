@@ -34,12 +34,12 @@ What gets returned then is `'@bobjones'`;
 
 ## API Functions
 
-[`array_add`](https://github.com/WPFulcrum/Support/wiki/array_add) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [`array_exists`](https://github.com/WPFulcrum/Support/wiki/array_exists)
+[`array_add`](https://github.com/WPFulcrum/Support/wiki/array_add) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [`array_exists`](https://github.com/WPFulcrum/Support/wiki/array_exists)
  
-[`array_flatten_into_dot`](https://github.com/WPFulcrum/Support/wiki/array_flatten_into_dot) &nbsp;&nbsp;&nbsp; [`array_get`](https://github.com/WPFulcrum/Support/wiki/array_get)
+[`array_flatten_into_dots`](https://github.com/WPFulcrum/Support/wiki/array_flatten_into_dots) &nbsp;&nbsp;&nbsp; [`array_get`](https://github.com/WPFulcrum/Support/wiki/array_get)
 
-[`array_get_except`](https://github.com/WPFulcrum/Support/wiki/array_get_except) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  [`array_has`](https://github.com/WPFulcrum/Support/wiki/array_has)
+[`array_get_except`](https://github.com/WPFulcrum/Support/wiki/array_get_except) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  [`array_has`](https://github.com/WPFulcrum/Support/wiki/array_has)
 
-[`array_pluck`](https://github.com/WPFulcrum/Support/wiki/array_pluck) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [`array_pull`](https://github.com/WPFulcrum/Support/wiki/array_pull)
+[`array_pluck`](https://github.com/WPFulcrum/Support/wiki/array_pluck) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [`array_pull`](https://github.com/WPFulcrum/Support/wiki/array_pull)
 
-[`array_remove`](https://github.com/WPFulcrum/Support/wiki/array_remove) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [`array_set`](https://github.com/WPFulcrum/Support/wiki/array_set)
+[`array_remove`](https://github.com/WPFulcrum/Support/wiki/array_remove) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;[`array_set`](https://github.com/WPFulcrum/Support/wiki/array_set)
