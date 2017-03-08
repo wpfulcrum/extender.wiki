@@ -32,6 +32,8 @@ $twitter_handle = array_pull( $user, 'social.twitter' );
 ```
 
 For the above example, the array `$user` now holds the following values:
+
+```
 /**
   array(
    	'user_id'   => 504,
