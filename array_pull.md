@@ -1,4 +1,4 @@
-The `array_pull()` function walks the given array.  When it finds the requested element (via the key(s)), it removes it.  As the array is being worked on by reference, it changes the given array.  Then it returns the removed element's value.
+The `array_pull()` function walks through the given array.  When it finds the requested element (via the key(s)), it removes it.  As the array is being worked on by reference, it changes the given array.  Then it returns the removed element's value.
 
 Pay attention as this function does multiple tasks:
 
