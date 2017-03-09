@@ -1,4 +1,4 @@
-The `array_has()` function walks the given array or `ArrayAccess` object to checks if the specified element or offset exists. You can use dot notation to drill down to the specific key/offset depth that you need to check.
+The `array_has()` function walks through the given array or `ArrayAccess` object to check if the specified element or offset exists. You can use dot notation to drill down to the specific key/offset depth that you need to check.
 
 Syntax:
 
