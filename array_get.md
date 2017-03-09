@@ -1,4 +1,4 @@
-The `array_get()` function walks through the array to fetch the value of the element you specific via the key.  The key can be in dot notation, a single key, or an array of keys.
+The `array_get()` function walks through the array to fetch the value of the element you specify via the key.  The key can be in dot notation, a single key, or an array of keys.
 
 Syntax:
 
