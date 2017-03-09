@@ -1,4 +1,4 @@
-The `array_pluck()` function plucks an array of values from the given array.  You pass in the keys that you want to find.  Then the function walks the array to find each and builds a new array for you.
+The `array_pluck()` function plucks an array of values from the given array.  You pass in the keys that you want to find.  Then the function walks through the array to find each and builds a new array for you.
 
 ## Syntax:
 
