@@ -1,4 +1,4 @@
-The `array_get_first_element()` function gets the first element of the given array.  If the array is empty, then the default value is returned.
+The `array_get_first_element()` function gets the first element's value of the given array.  If the array is empty, then the default value is returned.
 
 ## Syntax
 
