@@ -11,9 +11,9 @@ mixed array_get_last_element(
 
 Where: 
 
-`$subjectArray` is the array that you want the function to work on
+- `$subjectArray` is the array that you want the function to work on
 
-`$defaultValue` is optional. If given array is empty, then the default value is returned.  You can pass what you want as the second argument, else `null` is used.
+- `$defaultValue` is optional. If given array is empty, then the default value is returned.  You can pass what you want as the second argument, else `null` is used.
 
 ## When to Use This Function
 
