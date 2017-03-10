@@ -1,9 +1,5 @@
 The `array_get_first_element()` function returns the value of the given array's first element.  If the array is empty, then the default value is returned.
 
-PHP gives us `array_shift( $subjectArray )` to get the first element.  However, `array_shift()` also removes the element from the array, shortening it by one.
-
-There are times when you don't want to modify the array, but rather just get the first element. `array_get_first_element()` gives you means to do this.  Your array is not changed.
-
 ## Syntax
 
 ```
@@ -12,6 +8,19 @@ mixed array_get_first_element(
      [ mixed $defaultValue = null ]
 );
 ```
+
+Where: 
+
+`$subjectArray` is the array that you want the function to work on
+`$defaultValue` is optional. If given array is empty, then the default value is returned.  You can pass what you want as the second argument, else `null` is used.
+
+## When to Use This Function
+
+You will use `array_get_first_element()` when you do not want to modify the array, but rather just want the first element's value.
+
+PHP gives us `array_shift( $subjectArray )` to get the first element.  However, `array_shift()` also removes the element from the array, shortening it by one.
+
+Or you could iterate the array with a `foreach` or some other PHP construct.  Using `array_get_first_element()` reduces your code and makes it more readable.  The name of this function tells you what it does and what will happen when you invoke it.
 
 ## Examples
 
