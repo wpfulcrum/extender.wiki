@@ -45,7 +45,7 @@ array_get_last_element( $user );
 // Returns: false
 ```
 
-In this example, we have an array of arrays.  When passing it into `array_get_first_element`, the first element's array is returned, giving you the user's data.
+In this example, we have an array of arrays.  When passing it into `array_get_last_element`, the last element's array is returned, giving you the user's data.
 
 ```
 $data = array(
