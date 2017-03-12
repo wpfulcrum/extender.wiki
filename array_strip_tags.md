@@ -2,7 +2,10 @@ The `array_strip_tags()` function strips the HTML and PHP tags from each element
 
 You can escape one level of the array, or for deeper arrays, you can set the second argument to true.
 
-Note: This function also trims each element's value after processing the `strip_tags` function.
+**Notes:** 
+
+1. This function also trims each element's value after processing the `strip_tags` function.
+2. The original subject array is changed when running this function, as it's passed by reference.
 
 ## Syntax
 
@@ -15,7 +18,7 @@ array array_esc_attr(
 
 Where:
 
-`$subjectArray` is the array to work on and contains the subset you want
+`$subjectArray` is the array to work on
 
 `$goDeep` when `true`, this function will escape all string values at each level within the subject array; else, only the first depth level is escaped.
 
