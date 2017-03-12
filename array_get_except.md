@@ -2,6 +2,10 @@ The `array_get_except()` function walks through the given array, removes the spe
 
 You can remove a specific element at any depth level using dot notation.  Or you can remove multiple elements using an array of keys. 
 
+## Uses Dot Notation?
+
+Yes.  The second parameter can be dot notation to indicate a deeply nested array position.
+
 ## Syntax
 
 ```
