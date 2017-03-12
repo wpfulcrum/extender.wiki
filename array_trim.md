@@ -4,6 +4,8 @@ The intent of this function is to reduce your code when you need to trim the ele
 
 You can escape one level of the array, or for deeper arrays, you can set the second argument to true.
 
+**Note:** The original subject array is changed when running this function, as it's passed by reference.
+
 ## Syntax
 
 ```
