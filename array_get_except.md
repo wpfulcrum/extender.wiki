@@ -2,16 +2,23 @@ The `array_get_except()` function walks through the given array, removes the spe
 
 You can remove a specific element at any depth level using dot notation.  Or you can remove multiple elements using an array of keys. 
 
-Syntax:
+## Syntax
 
 ```
 array array_get_except( 
      array $subjectArray, 
-     string|array $keys,
+     string|array $keys
 );
 ```
 
-Examples:
+where:
+
+`$subjectArray` is the array to work on
+
+`$keys` the key or keys that you want to exclude. 
+Keys can be a single key, a deeply nested key using dot notation, or an array of keys
+
+## Examples
 
 ```
 $user = array(
