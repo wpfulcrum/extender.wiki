@@ -2,16 +2,26 @@
 
 The `array_flatten_into_dots()` function flattens a multi-dimensional array into one single level with the keys compressed into dot notation to indicate each depth level.  If you want to prefix the keys, just pass in the prefix as the second argument.
 
-Syntax:
+## Uses Dot Notation?
+
+Yes. It returns a flatten array in dot notation.
+
+## Syntax
 
 ```
 array array_flatten_into_dots( 
      array array $subjectArray, 
-     [ string $keyPrefix ]
+     [ string $keyPrefix = '' ]
 );
 ```
 
-Examples:
+where:
+
+`$subjectArray` is the array to work on and flatten
+
+`$keyPrefix` (optional) When supplied, each of the keys is prefixed with the value you specify.
+
+## Examples
 
 ```
 $user     = array(
@@ -37,6 +47,8 @@ array(
 );
 */   
 ```
+
+## Example - Prefix
 
 Want a prefix added to the keys?  Just pass it as the 2nd parameter. Example:
 
