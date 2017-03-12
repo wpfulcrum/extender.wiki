@@ -1,10 +1,8 @@
 The `array_strip_tags()` function strips the HTML and PHP tags from each element's string value.  The function iterates through the subject array and then uses [`strip_tags()`](http://php.net/manual/en/function.strip-tags.php) to each string value.  
 
-Escaping means the following characters are encoded: `<` (less than), `>` (greater than), `&` (ampersand), `"` (double quote), and `'` (single quote).
-
 You can escape one level of the array, or for deeper arrays, you can set the second argument to true.
 
-Note: This function also trims each of the element's after processing the `strip_tags` function.
+Note: This function also trims each element's value after processing the `strip_tags` function.
 
 ## Syntax
 
