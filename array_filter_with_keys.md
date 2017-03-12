@@ -1,4 +1,4 @@
-The `array_filter_with_keys()` function filters an array by passing each `key => value` part to the given callback.  The callback is responsible for the filtering process.
+The `array_filter_with_keys()` function filters an array by passing each `key => value` part to the given callback.  The callback is responsible for the filtering process.  If the callback returns `true`, then the element is included in the returned dataset; else, it's excluded.
 
 ## Why Not Just Use `array_filter`?
 
@@ -11,7 +11,7 @@ Therefore, our function `array_filter_with_keys()` provides the same functionali
 ```
 array array_filter_with_keys( 
      array $subjectArray, 
-     callable $filteringCallback
+     [ callable $filteringCallback ]
 );
 ```
 
@@ -19,17 +19,84 @@ Where:
 
 `$subjectArray` is the array to work on
 
-`$filteringCallback` is a closure, function, or method that filters the elements
+`$filteringCallback` (optional) is a closure, function, or method that filters the elements. When you don't pass it a callback, this function strips all elements where the value is falsey.
 
-## When to Use
+## Example - Remove Falseys
 
-Use this function when you want to filter all of the elements in an array, but a convenience function is not available for the job.  This API provides a series of convenience filters, such as:
+```
+$dataSet  = array(
+	0 => 'foo',
+	1 => false,
+	2 => - 1,
+	3 => null,
+	4 => '',
+	5 => array(),
+	6 => 0,
+	7 => '0',
+	8 => array(
+		'foo',
+		'bar',
+	),
+);
 
-- [`array_esc_attr`](https://github.com/WPFulcrum/Support/wiki/array_esc_attr)
-- [`array_strip_tags`](https://github.com/WPFulcrum/Support/wiki/array_strip_tags)
-- [`array_trim`](https://github.com/WPFulcrum/Support/wiki/array_trim)
+$results = array_filter_with_keys( $dataSet );
+/**
+ * Returns:
+ * 
+ *  array(
+ *	    0 => 'foo',
+ *	    2 => - 1,
+ *	    8 => array(
+ *		    'foo',
+ *		    'bar',
+ *	    ),
+ *  );
+ */
+```
 
-But when you need a custom one, use this function when the web server is at less than PHP 5.6.0.
+## Example - Is Even
+
+```
+$dataSet  = array(
+	'a' => 1,
+	'b' => 2,
+	'c' => 3,
+	'd' => 4,
+	'e' => 5,
+	'f' => 6,
+	'g' => 7,
+	'h' => 8,
+);
+
+$evens = array_filter_with_keys( $dataSet, function ( $key, $value ) {
+	return $value % 2 === 0;
+} ) );
+
+/**
+ * Returns:
+ *
+ *  array(
+ *	    'b' => 2,
+ *	    'd' => 4,
+ *	    'f' => 6,
+ *	    'h' => 8,
+ *  );
+ */
+```
+
+Using the same dataset, you can pass any type of callable callback:
+
+```
+function isEvenNumber( $key, $value ) {
+	return $value % 2 === 0;
+}
+
+$evens = array_filter_with_keys( $dataSet, 'isEvenNumber' );
+
+// or if in a namespace
+
+$evens = array_filter_with_keys( $dataSet, __NAMESPACE__ . '\isEvenNumber' );
+```
 
 ***
 [&laquo; Back to Array API](https://github.com/WPFulcrum/Support/wiki/Array-API-Functionality)
