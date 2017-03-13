@@ -34,8 +34,6 @@ What gets returned then is `'@bobjones'`;
 
 ## API Functions
 
-## API Helpers
-
 Each of these API helpers is documented in the [Wiki](https://github.com/WPFulcrum/Support/wiki/Array-API-Functionality).
 
 <sup>*</sup> indicates this function works with dot notation.
