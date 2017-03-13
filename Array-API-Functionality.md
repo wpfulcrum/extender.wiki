@@ -34,16 +34,35 @@ What gets returned then is `'@bobjones'`;
 
 ## API Functions
 
+## API Helpers
 
-[`array_add`](https://github.com/WPFulcrum/Support/wiki/array_add)
+Each of these API helpers is documented in the [Wiki](https://github.com/WPFulcrum/Support/wiki/Array-API-Functionality).
+
+<sup>*</sup> indicates this function works with dot notation.
+
+[`array_add`](https://github.com/WPFulcrum/Support/wiki/array_add)<sup>*</sup>
 
 [`array_exists`](https://github.com/WPFulcrum/Support/wiki/array_exists)
  
-[`array_flatten_into_dots`](https://github.com/WPFulcrum/Support/wiki/array_flatten_into_dots)
+[`array_flatten_into_dots`](https://github.com/WPFulcrum/Support/wiki/array_flatten_into_dots)<sup>*</sup>
 
-[`array_get`](https://github.com/WPFulcrum/Support/wiki/array_get)
+[`array_has`](https://github.com/WPFulcrum/Support/wiki/array_has)<sup>*</sup>
 
-[`array_get_except`](https://github.com/WPFulcrum/Support/wiki/array_get_except)
+[`array_prepend`](https://github.com/WPFulcrum/Support/wiki/array_prepend)
+
+[`array_remove`](https://github.com/WPFulcrum/Support/wiki/array_remove)<sup>*</sup>
+
+[`array_set`](https://github.com/WPFulcrum/Support/wiki/array_set)<sup>*</sup>
+
+#### Selection Functions
+
+These functions allow you to select the subset of elements you want from the subject array:
+
+[`array_get`](https://github.com/WPFulcrum/Support/wiki/array_get)<sup>*</sup>
+
+[`array_get_except`](https://github.com/WPFulcrum/Support/wiki/array_get_except)<sup>*</sup>
+
+[`array_filter_with_keys`](https://github.com/WPFulcrum/Support/wiki/array_filter_with_keys)
 
 [`array_get_first_element`](https://github.com/WPFulcrum/Support/wiki/array_get_first_element)
 
@@ -53,25 +72,15 @@ What gets returned then is `'@bobjones'`;
 
 [`array_get_last_match`](https://github.com/WPFulcrum/Support/wiki/array_get_last_match)
 
-[`array_get_only`](https://github.com/WPFulcrum/Support/wiki/array_get_only)
+[`array_get_only`](https://github.com/WPFulcrum/Support/wiki/array_get_only)<sup>*</sup>
 
-[`array_has`](https://github.com/WPFulcrum/Support/wiki/array_has)
+[`array_pluck`](https://github.com/WPFulcrum/Support/wiki/array_pluck)<sup>*</sup>
 
-[`array_pluck`](https://github.com/WPFulcrum/Support/wiki/array_pluck)
+[`array_pull`](https://github.com/WPFulcrum/Support/wiki/array_pull)<sup>*</sup>
 
-[`array_prepend`](https://github.com/WPFulcrum/Support/wiki/array_prepend)
-
-[`array_pull`](https://github.com/WPFulcrum/Support/wiki/array_pull)
-
-[`array_remove`](https://github.com/WPFulcrum/Support/wiki/array_remove)
-
-[`array_set`](https://github.com/WPFulcrum/Support/wiki/array_set)
-
-#### Filtering Functions
+#### Escaping Functions
 
 [`array_esc_attr`](https://github.com/WPFulcrum/Support/wiki/array_esc_attr)
-
-[`array_filter_with_keys`](https://github.com/WPFulcrum/Support/wiki/array_filter_with_keys)
 
 [`array_strip_tags`](https://github.com/WPFulcrum/Support/wiki/array_strip_tags)
 
