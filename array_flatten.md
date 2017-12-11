@@ -18,18 +18,44 @@ where,
 
 ## Example
 
+For the given array:
+
 ```php
 $user = [
-	'user_id'   => 504,
-	'name'      => 'Bob Jones',
-	'social'    => [
-		'twitter' => '@bobjones',
-	],
+    'user_id' => 504,
+    'name'    => 'Bob Jones',
+    'social'  => [
+        'twitter' => '@bobjones',
+        'website' => [
+            'personal' => 'https://bobjones.com',
+            'business' => 'https://example.com',
+        ],
+    ],
 ];
+```
 
+With no delimiter specified, you would get:
+
+```php
 $user = array_flatten($user);
 
+// $user = [504, 'Bob Jones', '@bobjones'];
+```
+
+If you wanted a depth of 1, you would get:
+
+```php
+$user = array_flatten($user, 1);
+
 /**
-$user = [504, 'Bob Jones', '@bobjones'];
+$user = [
+    504,
+    'Bob Jones',
+    '@bobjones',
+    [
+        'personal' => 'https://bobjones.com',
+        'business' => 'https://foo.com',
+    ],
+];
 */
 ```
