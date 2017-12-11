@@ -9,3 +9,27 @@ array array_flatten(
    array $subjectArray, 
    int $depth = INF
 );
+```
+where,
+
+`$subjectArray` is the array to work on
+
+`$depth` is the depth to flatten, meaning the number of levels within the `$subjectArray` to flatten.  It defaults to infinite, meaning the entire array.
+
+## Examples
+
+```
+$user = [
+	'user_id'   => 504,
+	'name'      => 'Bob Jones',
+	'social'    => [
+		'twitter' => '@bobjones',
+	],
+];
+
+$user = array_flatten($user);
+
+/**
+$user = [504, 'Bob Jones', '@bobjones'];
+*/
+```
