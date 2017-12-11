@@ -29,7 +29,7 @@ $user = [
 ```
 The default of `','` gives you:
 
-```
+```php
 $user = array_flatten_into_delimited_list($user);
 
 // $user = '504,Bob Jones,@bobjones';
@@ -37,7 +37,7 @@ $user = array_flatten_into_delimited_list($user);
 
 Or when you specify a delimiter, you would get:
 
-```
+```php
 $user = array_flatten_into_delimited_list($user, ' | ');
 
 // $user = '504 | Bob Jones | @bobjones';
