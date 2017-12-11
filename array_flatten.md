@@ -44,7 +44,7 @@ $user = array_flatten($user);
 
 If you wanted a depth of 1, you would get:
 
-```php
+```
 $user = array_flatten($user, 1);
 
 /**
