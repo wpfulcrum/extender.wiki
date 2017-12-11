@@ -16,9 +16,9 @@ where,
 
 `$depth` is the depth to flatten, meaning the number of levels within the `$subjectArray` to flatten.  It defaults to infinite, meaning the entire array.
 
-## Examples
+## Example
 
-```
+```php
 $user = [
 	'user_id'   => 504,
 	'name'      => 'Bob Jones',
